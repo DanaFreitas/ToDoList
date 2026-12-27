@@ -1,0 +1,109 @@
+12/07 for the ToDo list, I need ot do a few things
+
+need to make a new task
+
+I need to have an array of objects to hold the item
+
+each object needs to:
+    be changable
+    be deleted
+    
+Use react for the "todo list item" component. 
+
+
+I should start by having an outline, 
+a "page" for all of the list to be built out on 
+
+
+THEN, I shall make a component.
+the various tasks.
+    create change delete
+
+create will.... i could hsve every line be a component.
+
+do i want them to add it wherever, or just at the bottom
+
+change can be done by clicking on the component 
+(will need a cursor and/or color change)
+
+will also need to have a little button in the corner to delete it.
+
+realization: I COULD just have a bunch of lines anything added anywhere WITHOUT 
+componenets, but that wouldnt be good practice.
+
+so maybe have a "create todo" item
+
+now ot design the list 
+
+The list is at an adequate first step. Need to properly size it first.
+Then do somethign about the issue of it scrolling down FAR to much. 
+
+12/16
+
+needed top give html a base size or else its 32rem is a hight of 2x unlimited
+
+12/17
+
+figuring out how to best do compoenents.
+should porablby have 2 sets
+    the taskbook component  
+    and the task component
+
+    12/18 starting a bit more fresh. probably dont need the taskbook component...
+    called taskbook. will go with myapp for ease.
+
+          <CreateButton />
+          = return createElement(CreateButton)
+
+I need to not forget to run the vite server first. should be part of boilerplate 
+
+12/19
+
+can practice props with both the text and by giving a title
+jsdom gives a way to simulate a real web server. tried it when wanting to test alert
+
+part 2 will be to test jsdom. 
+I am ALSO tseting vitest. Maybe I shoudl do 1 at a time instead and instead of alert
+have a success in the command line 
+
+12/20
+
+maybe forget the vitestt. focus on react.
+on MakeANote, I need to both make a new object and to append its existance on the array
+
+the buton triger is working. the ai is not. need to connect
+document.createelement with the components.
+
+12/21
+
+  return <MakeANote />;
+figure out why note not showing up 
+do NOT use onlick, react doesnt pay attention to click handlers. only components being returned
+
+need to learn more about state
+
+notes need something like index = X, text = Y and a delete button 
+
+<></>
+
+This is a fragment. In react, there can only be 1 parent element in a component.
+A fragment can be that parent so the other elements are siblings without causing an error.
+
+12/25 probably should update the create button. dont need any js itself in there 
+
+props can help. props data passed from parent to child. but functions can br passed too. so a "create"note function can be passed to events and submissions. 
+    events can be the event and the return
+
+i could get the note to appear, just need to modify everything especially the fact its such as modifyable text area
+
+12/26 
+
+in react objects and classes DO NOT fit in components. remember, components are functions that also return reusable blocks of visual code 
+
+I added a delete button. Or I think I did. do I have it a sibling of the textarea or a child?
+    Child.
+Does the color focus on the component itself or the textarea?
+
+12/27
+
+was suggested to just make the todo list

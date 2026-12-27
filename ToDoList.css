@@ -1,0 +1,61 @@
+
+html {
+  font-size: 16px
+}
+
+body {
+  margin: 0;
+}
+
+.lined-notes {
+  box-sizing: border-box;
+  display: block;
+  width: 90%;
+  max-width: 15rem;
+  height: 10rem;
+  padding: 0 1rem;
+  border: 1px solid #143F45;
+  border-radius: 0;
+  color: inherit;
+  font: inherit;
+  line-height: 1rem;
+  resize: none;
+  background-color: #ffff00;
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 1px),
+    #143F45 1px
+  );
+  background-size: 100% 1rem;
+  margin-inline: auto
+}
+
+@media (max-width: 768px) {
+  .lined-notes {
+    max-width: 100%;
+
+  }
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.TheCreateButton {
+  box-sizing: border-box;
+  position: absolute;
+  top: 10%; 
+  width: 3rem;
+  height: 3rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background-color: blue;
+  color: white;
+}
+
+.TheCreateButton:hover {
+  background-color: red;
+}
